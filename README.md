@@ -13,3 +13,4 @@ Currently learning about sparse matrix kernels and how caches and memory bandwid
 - [mri-report-extraction](https://github.com/SergioGuri/mri-report-extraction): data extraction from breast MRI reports with an LLM
 - [tribe](https://github.com/SergioGuri/tribe-app): Flutter and Firebase app for organizing sports activities (team project)
 - [eeg-sleep-staging](https://github.com/SergioGuri/eeg-sleep-staging): sleep stage classification from EEG with Python (team project)
+- [movie-recommender-gnn](https://github.com/SergioGuri/movie-recommender-gnn): movie recommendation from posters and plot summaries with GNNs (team project)
