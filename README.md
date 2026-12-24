@@ -12,3 +12,4 @@ Currently learning about sparse matrix kernels and how caches and memory bandwid
 - [avr-patient-monitor](https://github.com/SergioGuri/avr-patient-monitor): IoT patient monitor in embedded C on an ATmega328PB (team project)
 - [mri-report-extraction](https://github.com/SergioGuri/mri-report-extraction): data extraction from breast MRI reports with an LLM
 - [tribe](https://github.com/SergioGuri/tribe-app): Flutter and Firebase app for organizing sports activities (team project)
+- [eeg-sleep-staging](https://github.com/SergioGuri/eeg-sleep-staging): sleep stage classification from EEG with Python (team project)
